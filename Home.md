@@ -3,4 +3,4 @@
 ***
 
 
-Made from the Fabric Example Mod. [Fabric](www.fabricmc.net)
+Made from the Fabric Example Mod. [Fabric](https://www.fabricmc.net)
