@@ -20,7 +20,7 @@ gradlew build
 gradlew runClient
 ```
 ***
-5. Follow the very helpful tutorials form Fabric
+5. Follow the very helpful tutorials from Fabric to add more.
 
 [Fabric Tutorials](https://fabricmc.net/wiki/tutorial:introduction)
 ***
